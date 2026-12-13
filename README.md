@@ -1,4 +1,5 @@
 # X-ray detector pose calibration in MATLAB
+Adi Natan
 
 ## First run
 
